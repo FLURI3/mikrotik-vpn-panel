@@ -1,0 +1,11 @@
+{
+  "panel_user": "admin",
+  "panel_password_sha256": "replace_with_sha256_password_hash",
+  "mikrotik_user": "automation",
+  "mikrotik_password": "replace_with_router_password",
+  "mode": "selected",
+  "ips": [],
+  "domain_rules": "direct:example.org",
+  "server_latencies": {},
+  "current_server": ""
+}
